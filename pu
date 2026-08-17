@@ -1,0 +1,9 @@
+unzip ~/Downloads/torremedia-deploy.zip -d /tmp/tm
+cd /tmp/tm/deploy
+
+git init -b main
+git add -A
+git commit -m "Landing Torre Media: Google Ads + Growth"
+
+gh repo create torre-media-web --private --source=. --push
++
